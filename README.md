@@ -1,5 +1,5 @@
 <img align="right" src="https://komarev.com/ghpvc/?username=Supercrafter100" alt="Supercrafter100" />
-<!-- -->
+
 <h1 align="center">
   <a href="https://git.io/typing-svg">
     <img src=https://readme-typing-svg.herokuapp.com/?lines=Hello,+There!+👋;I+am+Supercrafter100!&center=true&size=30">
@@ -39,7 +39,7 @@
     </a>
   </div>
   <br>
-  <img src="github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Supercrafter100&theme=react-dark&bg_color=20232a&hide_border=true" width="100%"/>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Supercrafter100&theme=react-dark&bg_color=20232a&hide_border=true" width="100%"/>
 </p>
 
 <hr>
